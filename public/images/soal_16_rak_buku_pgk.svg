@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250">
+  <rect width="640" height="250" rx="18" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="2"/>
+  <text x="320" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0c4a6e">DATA BUKU DI PERPUSTAKAAN SEKOLAH</text>
+
+  <!-- Rak Cerita: 125 -->
+  <rect x="28" y="50" width="180" height="176" rx="14" fill="#ffffff" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="52" y="72" width="24" height="72" rx="3" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+  <rect x="80" y="64" width="24" height="80" rx="3" fill="#3b82f6" stroke="#1e40af" stroke-width="1.5"/>
+  <rect x="108" y="76" width="24" height="68" rx="3" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="136" y="68" width="24" height="76" rx="3" fill="#10b981" stroke="#047857" stroke-width="1.5"/>
+  <rect x="44" y="144" width="148" height="10" rx="3" fill="#78350f"/>
+  <text x="118" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155">Rak Cerita</text>
+  <rect x="58" y="186" width="120" height="28" rx="6" fill="#e0f2fe"/>
+  <text x="118" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0369a1">125 Buku</text>
+
+  <!-- Rak Sains: 84 -->
+  <rect x="230" y="50" width="180" height="176" rx="14" fill="#ffffff" stroke="#34d399" stroke-width="2"/>
+  <rect x="260" y="76" width="24" height="68" rx="3" fill="#14b8a6" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="288" y="68" width="24" height="76" rx="3" fill="#6366f1" stroke="#4338ca" stroke-width="1.5"/>
+  <rect x="316" y="80" width="24" height="64" rx="3" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+  <rect x="344" y="72" width="24" height="72" rx="3" fill="#0ea5e9" stroke="#0369a1" stroke-width="1.5"/>
+  <rect x="246" y="144" width="148" height="10" rx="3" fill="#78350f"/>
+  <text x="320" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155">Rak Sains</text>
+  <rect x="260" y="186" width="120" height="28" rx="6" fill="#d1fae5"/>
+  <text x="320" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#047857">84 Buku</text>
+
+  <!-- Rak Dongeng: 115 -->
+  <rect x="432" y="50" width="180" height="176" rx="14" fill="#ffffff" stroke="#c084fc" stroke-width="2"/>
+  <rect x="458" y="70" width="24" height="74" rx="3" fill="#a855f7" stroke="#6b21a8" stroke-width="1.5"/>
+  <rect x="486" y="78" width="24" height="66" rx="3" fill="#ec4899" stroke="#9d174d" stroke-width="1.5"/>
+  <rect x="514" y="66" width="24" height="78" rx="3" fill="#f97316" stroke="#c2410c" stroke-width="1.5"/>
+  <rect x="542" y="74" width="24" height="70" rx="3" fill="#eab308" stroke="#a16207" stroke-width="1.5"/>
+  <rect x="448" y="144" width="148" height="10" rx="3" fill="#78350f"/>
+  <text x="522" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#334155">Rak Dongeng</text>
+  <rect x="462" y="186" width="120" height="28" rx="6" fill="#f3e8ff"/>
+  <text x="522" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#7e22ce">115 Buku</text>
+</svg>

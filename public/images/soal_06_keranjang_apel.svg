@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260">
+  <rect width="600" height="260" rx="18" fill="#fefce8" stroke="#fde047" stroke-width="2"/>
+  <text x="300" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#854d0e">HASIL PANEN BUAH APEL</text>
+
+  <!-- Keranjang Merah: 48 Apel -->
+  <rect x="35" y="52" width="225" height="186" rx="16" fill="#fff1f2" stroke="#fda4af" stroke-width="2"/>
+  <!-- Apel-apel dekoratif -->
+  <circle cx="95" cy="112" r="18" fill="#ef4444" stroke="#991b1b" stroke-width="2"/>
+  <path d="M95 94 Q98 84 106 86" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="132" cy="108" r="18" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+  <path d="M132 90 Q135 80 143 82" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="170" cy="112" r="18" fill="#ef4444" stroke="#991b1b" stroke-width="2"/>
+  <path d="M170 94 Q173 84 181 86" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="204" cy="116" r="16" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+  <!-- Badan Keranjang -->
+  <path d="M72 124 L222 124 L204 182 L90 182 Z" fill="#be123c" stroke="#881337" stroke-width="2.5"/>
+  <line x1="86" y1="142" x2="208" y2="142" stroke="#fda4af" stroke-width="2"/>
+  <line x1="92" y1="162" x2="202" y2="162" stroke="#fda4af" stroke-width="2"/>
+  <rect x="82" y="192" width="132" height="34" rx="8" fill="#ffffff" stroke="#e11d48" stroke-width="2"/>
+  <text x="148" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#9f1239">48 Buah Apel</text>
+
+  <!-- Simbol Tambah -->
+  <circle cx="300" cy="145" r="22" fill="#eab308"/>
+  <text x="300" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">+</text>
+
+  <!-- Keranjang Hijau: 35 Apel -->
+  <rect x="340" y="52" width="225" height="186" rx="16" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+  <circle cx="404" cy="112" r="18" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+  <path d="M404 94 Q407 84 415 86" fill="none" stroke="#14532d" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="442" cy="108" r="18" fill="#16a34a" stroke="#166534" stroke-width="2"/>
+  <path d="M442 90 Q445 80 453 82" fill="none" stroke="#14532d" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="480" cy="112" r="18" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+  <path d="M480 94 Q483 84 491 86" fill="none" stroke="#14532d" stroke-width="3" stroke-linecap="round"/>
+  <path d="M377 124 L527 124 L509 182 L395 182 Z" fill="#15803d" stroke="#14532d" stroke-width="2.5"/>
+  <line x1="391" y1="142" x2="513" y2="142" stroke="#86efac" stroke-width="2"/>
+  <line x1="397" y1="162" x2="507" y2="162" stroke="#86efac" stroke-width="2"/>
+  <rect x="387" y="192" width="132" height="34" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <text x="453" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#166534">35 Buah Apel</text>
+</svg>
